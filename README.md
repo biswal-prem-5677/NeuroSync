@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/NeuroSync/master/assets/banner.svg" alt="NeuroSync" width="100%"/></p>
+
 # NeuroSync
 
 **A career intelligence engine that shows its work.**
