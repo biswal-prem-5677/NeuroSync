@@ -60,8 +60,11 @@ env/
 
 # Model caches — sentence-transformers / HuggingFace / spaCy pull these at
 # runtime; they are large and reproducible from requirements.txt.
+# /models/ is anchored to the repo root on purpose: an unanchored `models/` also matched the
+# source package core/backend/app/models/, which was therefore never committed and made the
+# backend impossible to run (or test in CI) from a clean clone.
 .cache/
-models/
+/models/
 
 # Local SQLite databases. Production is Postgres (doc 15 §4); a .db file in the
 # tree is somebody's scratch data and must never be committed.
